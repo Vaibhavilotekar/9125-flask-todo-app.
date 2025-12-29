@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Task</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Edit Task</h2>
+
+    <form method="POST">
+        <input type="text" name="item" value="{{ task.text }}" required>
+        <input type="datetime-local" name="deadline" value="{{ task.deadline }}" required>
+        <button type="submit" class="btn">Update</button>
+    </form>
+
+    <p>Original Created Time: {{ task.created }}</p>
+    <a href="{{ url_for('tasks') }}">Back</a>
+</body>
+</html>

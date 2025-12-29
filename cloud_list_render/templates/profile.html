@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile - {{ username }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Profile: {{ username }}</h2>
+    <a href="{{ url_for('tasks') }}">Back to Tasks</a> | <a href="{{ url_for('logout') }}">Logout</a>
+
+    <h3>Change Password</h3>
+    <form method="POST">
+        <input type="password" name="current_password" placeholder="Current Password" required><br><br>
+        <input type="password" name="new_password" placeholder="New Password" required><br><br>
+        <input type="password" name="confirm_password" placeholder="Confirm New Password" required><br><br>
+        <button type="submit" class="btn">Change Password</button>
+    </form>
+</body>
+</html>
